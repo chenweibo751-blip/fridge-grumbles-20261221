@@ -6,7 +6,7 @@ from pathlib import Path
 
 ENTRY = (
     "2 a.m. again: 'just water,' you said, interrogated the soup, "
-    "stole the cheese, and left the milk sweating in my door."
+    "stole the cheese, and left the milk sweating in my door again."
 )
 CAP = 139
 
